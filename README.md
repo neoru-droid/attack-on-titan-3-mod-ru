@@ -45,7 +45,7 @@
 
 Dynamic AOB table with 15 reversible scripts and live pointers for **Attack on Titan 3 / A.O.T. 3** (Steam AppID `2916700`, verified on Steam build `26917873`, process `AOT3.exe`).
 
-Direct download: [AttackOnTitan3_v1.0.CT (EN)](https://github.com/neoru-droid/attack-on-titan-3-mod-ru/releases/download/v1.0/AttackOnTitan3_v1.0.CT) · [AttackOnTitan3_RU_v1.0.CT (RU)](https://github.com/neoru-droid/attack-on-titan-3-mod-ru/releases/download/v1.0/AttackOnTitan3_RU_v1.0.CT) · [English Showcase](https://neoru-droid.github.io/en/games/attack-on-titan-3/) · [Boosty](https://boosty.to/cd_tixo)
+Direct download: [AttackOnTitan3_v1.0.CT (EN)](https://github.com/neoru-droid/attack-on-titan-3-mod-ru/releases/download/v1.0/AttackOnTitan3_v1.0.CT) · [AttackOnTitan3_RU_v1.0.CT (RU)](https://github.com/neoru-droid/attack-on-titan-3-mod-ru/releases/download/v1.0/AttackOnTitan3_RU_v1.0.CT) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41764) · [English Showcase](https://neoru-droid.github.io/en/games/attack-on-titan-3/) · [Boosty](https://boosty.to/cd_tixo)
 
 - **Combat & ODM Gear (6):** God Mode (Player Only), Titan Damage Multiplier (default 5x, 9999 = One-Hit Kill), Infinite ODM Gas, Infinite Blade Durability, Infinite Battle Items & Spare Stock, Instant Titan Break.
 - **Arts & Fever (3):** Instant Combat Arts Cooldown, Instant Buddy Art Cooldown, Instant & Infinite Fever Gauge.
