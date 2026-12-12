@@ -1,10 +1,10 @@
-[English ↓](#user-content-en) · [Витрина игры](https://neoru-droid.github.io/games/attack-on-titan-3/)
+[English ↓](#user-content-en) · [Витрина игры](https://neoru-droid.com/games/attack-on-titan-3/)
 
 # Attack on Titan 3 / A.O.T. 3 - Таблица Cheat Engine (+25) [v1.4]
 
 Двадцать пять обратимых скриптов и живые указатели для **Attack on Titan 3 / A.O.T. 3** (Steam AppID `2916700`, проверено на сборке Steam `26917873`, процесс `AOT3.exe`). Работает на оригинале и вместе с моим [русификатором Attack on Titan 3](https://github.com/neoru-droid/attack-on-titan-3-ru).
 
-**[Страница игры, скриншоты и все проекты на витрине](https://neoru-droid.github.io/games/attack-on-titan-3/)**
+**[Страница игры, скриншоты и все проекты на витрине](https://neoru-droid.com/games/attack-on-titan-3/)**
 
 Скачать напрямую: [AttackOnTitan3_RU_v1.4.CT (RU)](https://github.com/neoru-droid/attack-on-titan-3-mod-ru/releases/download/v1.4/AttackOnTitan3_RU_v1.4.CT) · [AttackOnTitan3_v1.4.CT (EN)](https://github.com/neoru-droid/attack-on-titan-3-mod-ru/releases/download/v1.4/AttackOnTitan3_v1.4.CT) · [Все релизы](https://github.com/neoru-droid/attack-on-titan-3-mod-ru/releases/latest)
 
@@ -53,7 +53,7 @@
 
 Dynamic table with 25 reversible scripts and live pointers for **Attack on Titan 3 / A.O.T. 3** (Steam AppID `2916700`, verified on Steam build `26917873`, process `AOT3.exe`).
 
-Direct download: [AttackOnTitan3_v1.4.CT (EN)](https://github.com/neoru-droid/attack-on-titan-3-mod-ru/releases/download/v1.4/AttackOnTitan3_v1.4.CT) · [AttackOnTitan3_RU_v1.4.CT (RU)](https://github.com/neoru-droid/attack-on-titan-3-mod-ru/releases/download/v1.4/AttackOnTitan3_RU_v1.4.CT) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41764) · [English Showcase](https://neoru-droid.github.io/en/games/attack-on-titan-3/) · [Boosty](https://boosty.to/cd_tixo)
+Direct download: [AttackOnTitan3_v1.4.CT (EN)](https://github.com/neoru-droid/attack-on-titan-3-mod-ru/releases/download/v1.4/AttackOnTitan3_v1.4.CT) · [AttackOnTitan3_RU_v1.4.CT (RU)](https://github.com/neoru-droid/attack-on-titan-3-mod-ru/releases/download/v1.4/AttackOnTitan3_RU_v1.4.CT) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41764) · [English Showcase](https://neoru-droid.com/en/games/attack-on-titan-3/) · [Boosty](https://boosty.to/cd_tixo)
 
 - **Combat & ODM Gear (9):** God Mode (Player Only), Titan Damage Multiplier (5x / 9999 = OHK), Infinite ODM Gas, Infinite Blade Durability, Infinite Battle Items & Spare Stock, Instant Titan Break, Instant Combat Arts Cooldown (all difficulties), Instant Buddy Art Cooldown, Instant & Infinite Fever Gauge.
 - **Resources, Forge & Save Safety (8):** Unlimited Funds & Gain Multiplier (10x), Unlimited Materials & Gain Multiplier (10x, up to 999), Safe Materials (x999), Supplies (x99), and Ally Gifts (x99) excluding Valuables / Key Items, Clear Valuables / Key Items (save unbrick), EXP Multiplier (5x), Hero Points Multiplier (5x).
